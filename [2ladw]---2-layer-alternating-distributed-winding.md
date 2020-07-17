@@ -1,0 +1,1 @@
+Winding Configuration: 2-layer alternating orientation distributed winding
